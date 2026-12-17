@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 1.3.3（2026-12-18 · 多版本六维质检修订）
+
+- 多版本六维质检（中文上架包／中文通用仓／英文通用仓／英文上架包）：P1×1、P2×3、P3×6 清零。
+- 中文：`SKILL.md` frontmatter `description`「约 120 条」改「123 条」；【说明】加第 4 条（英文版引文译文声明）；`tests/scenarios.md` 头注「现行 v1.3.3」。
+- 英文：新增 18 件上架包（`_skill_publish/spark-prairie-fire-en/`，与中文上架同口径）；11 条失效条件补 `Failure:`／`Misuse:` 标签（7-05／9-02／9-03／9-06／9-11／2-13／8-03／8-05／8-06／8-09／8-14，24/24）；2-15 标题改 `One ruler: the relations of production (three prohibitions)`；8-08【Why】增补句标（译者注）；`SKILL.md` 体例示例 `note:` 改 `trace key`；NOTICE／SKILL／README 加引文译文声明；版本同步 1.3.3。
+- 判据正文无增删（123 条不变）；重打包 `dist/spark-prairie-fire.zip` 与 `dist/spark-prairie-fire-en.zip`。
+
 ## 1.3.2（2026-12-18 · 通用版同步）
 
 - 通用版（WorkBuddy／Claude Code／Codex／DeepSeek Harness）同源：frontmatter 加 `whenToUse`（供按描述触发的平台识别）；判据与正文未动。
