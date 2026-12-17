@@ -9,6 +9,7 @@
 - GitHub：https://github.com/LeonMa199401/spark-prairie-fire
 - Gitee：https://gitee.com/leonma19940126/spark-prairie-fire
 - English edition：https://github.com/LeonMa199401/spark-prairie-fire-en
+- PDF 版：[spark-prairie-fire-v1.3.4.pdf](spark-prairie-fire-v1.3.4.pdf)（77 页 · 与网页版同源）
 
 ---
 
